@@ -1,20 +1,25 @@
-### Sudip Khatiwada — AI Backend Engineer
+### Sudip Khatiwada — Backend Engineer
 
-Building production RAG pipelines and LLM systems.
+Building systems that handle real users, real data, and real failures.
 
 **Live projects:**
-- 🔵 [LegalSaathi](https://legalsaathi-ai.vercel.app) — 
-  Multilingual AI legal assistant · FastAPI · Weaviate · 
-  Groq · 3 microservices · AWS EC2
-- 🟠 [DocuMind AI](https://documind-ai-zeta.vercel.app) — 
-  RAG document Q&A · ~95% latency reduction · Redis · 
-  BullMQ · LLM-as-judge · Docker
 
-**Stack:** Node.js · TypeScript · Python · FastAPI · 
-LangChain · PGVector · Weaviate · Redis · BullMQ · 
-HuggingFace · Groq · Docker · AWS EC2 · GitHub Actions
+- 🔵 [LegalSaathi](https://legalsaathi-ai.vercel.app) —
+  Multilingual legal assistant · 3-microservice architecture ·
+  12 secured REST endpoints · Google OAuth · AWS EC2
 
-📍 Nepal · UTC+5:45  
-🌐 Remote worldwide · Onsite India/Nepal  
-📧 ksudip121@gmail.com  
-🔗 [sudipkhatiwada.vercel.app](https://sudipkhatiwada.vercel.app)
+- 🟠 [DocuMind AI](https://documind-ai-zeta.vercel.app) —
+  Document Q&A platform · Node.js + TypeScript ·
+  ~95% latency reduction via Redis · BullMQ · Docker · CI/CD
+
+**Stack:** Node.js · TypeScript · Express.js · PostgreSQL ·
+Prisma · Redis · BullMQ · MongoDB · Python · FastAPI ·
+Docker · AWS EC2 · Nginx · GitHub Actions
+
+**Currently learning:** Vector embeddings, RAG pipelines,
+and LLM integration — properly, from first principles.
+
+📍 Kathmandu, Nepal · UTC+5:45
+🌐 Remote worldwide · Onsite Kathmandu
+📧 info@khatiwadasudip.com.np
+🔗 [khatiwadasudip.com.np](https://khatiwadasudip.com.np)
