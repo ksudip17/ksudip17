@@ -1,23 +1,32 @@
-### Sudip Khatiwada — Backend Engineer
+### Sudip Khatiwada | Backend Engineer
 
 Building systems that handle real users, real data, and real failures.
 
-**Live projects:**
+Recently Junior Backend Developer at Dome Infosys (June to Oct 2026). Open to work, available immediately.
 
-- 🔵 [LegalSaathi](https://legalsaathi-ai.vercel.app) —
-  Multilingual legal assistant · 3-microservice architecture ·
+**Projects:**
+
+- 🟣 [PanditBaje](https://panditbaje.vercel.app/):
+  Booking marketplace for verified priests · Next.js, Express, PostgreSQL, Prisma ·
+  slot booking with atomic transactions · private KYC documents via signed URLs
+
+- 🔵 [LegalSaathi](https://legalsaathi-ai.vercel.app):
+  Multilingual legal information platform · 3-service architecture ·
   12 secured REST endpoints · Google OAuth · AWS EC2
 
-- 🟠 [DocuMind AI](https://documind-ai-zeta.vercel.app) —
-  Document Q&A platform · Node.js + TypeScript ·
+- 🟠 [DocuMind AI](https://documind-ai-zeta.vercel.app):
+  Document Q&A backend · Node.js + TypeScript ·
   ~95% latency reduction via Redis · BullMQ · Docker · CI/CD
 
+- 📦 [env-drift](https://www.npmjs.com/package/@sudip_18/env-drift):
+  Open-source npm CLI that finds environment variables missing from or unused in `.env.example`
+
 **Stack:** Node.js · TypeScript · Express.js · PostgreSQL ·
-Prisma · Redis · BullMQ · MongoDB · Python · FastAPI ·
+Prisma · MongoDB · Redis · BullMQ · Python · FastAPI ·
 Docker · AWS EC2 · Nginx · GitHub Actions
 
 **Currently learning:** Vector embeddings, RAG pipelines,
-and LLM integration — properly, from first principles.
+and LLM integration, properly, from first principles.
 
 📍 Kathmandu, Nepal · UTC+5:45
 🌐 Remote worldwide · Onsite Kathmandu
