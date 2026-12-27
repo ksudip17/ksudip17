@@ -31,10 +31,6 @@ Docker · AWS EC2 · Nginx · GitHub Actions
   <img src="https://streak-stats.demolab.com?user=ksudip17&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ksudip17&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ksudip17&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</p>
 
 **Currently learning:** Vector embeddings, RAG pipelines,
 and LLM integration, properly, from first principles.
